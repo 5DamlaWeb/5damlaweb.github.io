@@ -1,5 +1,13 @@
 # 5Damla · Akıllı Sulama Web Paneli
 
+🌐 **Canlı Web Adresi:** [https://axiommmm.github.io/5DamlaWeb/](https://axiommmm.github.io/5DamlaWeb/)
+
+<p align="center">
+  <a href="https://axiommmm.github.io/5DamlaWeb/">
+    <img src="qr/5Damla_QR.png" alt="5Damla Akıllı Sulama Karekod" width="320" />
+  </a>
+</p>
+
 Mevcut tarımsal sulama altyapısını (damla, yağmurlama, salma) ek donanım masrafı zorunluluğu olmadan optimize eden **Online + Offline Hibrit LightGBM** tabanlı akıllı sulama karar destek platformunun **Masaüstü ve Mobil Uyumlu (Responsive) Flutter Web** sürümüdür.
 
 ## Öne Çıkan Özellikler
