@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="5Damla Akıllı Sulama Web Paneli — Mevcut sulama sisteminizle su ve enerji tasarrufu sağlayan hibrit yapay zeka karar destek platformu.">
+  <meta name="theme-color" content="#0D351C">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="5Damla Akıllı Sulama">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>5Damla · Akıllı Sulama Web Paneli</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #F4F7F4;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #initial-loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0D351C 0%, #16522B 100%);
+      color: #FFFFFF;
+      z-index: 9999;
+      transition: opacity 0.28s ease;
+    }
+    .loader-badge {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 28px;
+    }
+    .loader-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      margin-bottom: 6px;
+    }
+    .loader-sub {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 20px;
+    }
+    .loader-bar {
+      width: 160px;
+      height: 4px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.18);
+      overflow: hidden;
+    }
+    .loader-bar-inner {
+      width: 55%;
+      height: 100%;
+      background: #A7F3D0;
+      border-radius: 4px;
+      animation: slide 1.1s infinite ease-in-out;
+    }
+    @keyframes slide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(220%); }
+    }
+  </style>
+</head>
+<body>
+  <div id="initial-loader">
+    <div class="loader-badge">💧</div>
+    <div class="loader-title">5Damla · Akıllı Sulama</div>
+    <div class="loader-sub">Web paneli hazırlanıyor...</div>
+    <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('initial-loader');
+      if (el) {
+        el.style.opacity = '0';
+        setTimeout(function () { el.remove(); }, 300);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
