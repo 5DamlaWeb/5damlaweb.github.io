@@ -1,9 +1,9 @@
 # 5Damla · Akıllı Sulama Web Paneli
 
-🌐 **Canlı Web Adresi:** [https://axiommmm.github.io/5DamlaWeb/](https://axiommmm.github.io/5DamlaWeb/)
+🌐 **Canlı Web Adresi:** [https://5damlaweb.github.io/](https://5damlaweb.github.io/)
 
 <p align="center">
-  <a href="https://axiommmm.github.io/5DamlaWeb/">
+  <a href="https://5damlaweb.github.io/">
     <img src="qr/5Damla_QR.png" alt="5Damla Akıllı Sulama Karekod" width="320" />
   </a>
 </p>
